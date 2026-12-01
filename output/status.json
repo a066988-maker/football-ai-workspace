@@ -1,65 +1,64 @@
 {
-  "updated_at": "2026-12-01T04:41:15+08:00",
+  "updated_at": "2026-12-01T13:08:00+08:00",
   "status": "insufficient_verified_odds",
-  "window_start": "2026-11-30T16:00+08:00",
-  "window_end": "2026-12-01T08:00+08:00",
-  "source": "https://bf.titan007.com/football/",
-  "source_note": "Titan007 dated football schedule plus verified public markets when available.",
+  "window_start": "2026-12-01T16:00+08:00",
+  "window_end": "2026-12-02T08:00+08:00",
+  "source": "https://livestatic.titan007.com/vbsxml/",
+  "source_note": "Public Titan007 football feed; no invented matches/odds",
   "direct_error": "RemoteDisconnected: Remote end closed connection without response",
   "dated_schedule": {
-    "2026-11-30": "143 eligible rows",
-    "2026-12-01": "0 eligible rows"
+    "2026-12-01": "0 eligible rows",
+    "2026-12-02": "0 eligible rows"
   },
-  "collection_method": "titan_dated_and_live",
   "browser_diagnostics": {
     "title": "足球比分_足球直播_足球比分直播-新球体育-球探体育",
     "homepage_error": null,
-    "dated_candidates": 143,
-    "homepage_candidates": 13,
-    "browser_rows": 244,
+    "dated_candidates": 0,
+    "homepage_candidates": 295,
+    "browser_rows": 315,
     "browser_market_arrays": 0,
     "schedule_sample": [
       [
-        "3118113",
-        "#00CCCC",
-        "以丙",
-        "以丙",
+        "3118892",
+        "#950000",
+        "印孟超",
+        "印孟超",
         "",
-        "佐菲海法",
-        "佐菲海法",
+        "KSA青年",
+        "KSA青年",
         "",
-        "普尔布内",
-        "普爾布內",
+        "CFCI U19",
+        "CFCI U19",
         "",
-        "02:45",
-        "2026,11,1,03,53,37",
-        "3",
-        "1",
-        "2",
+        "14:30",
+        "2026,11,1,14,30,00",
         "0",
-        "1",
+        "0",
+        "0",
+        "",
+        "",
         "0",
         "0"
       ],
       [
-        "3069789",
-        "#999900",
-        "比U21",
-        "比U21",
+        "3118034",
+        "#081428",
+        "东亚女U15",
+        "東亞女U15",
         "",
-        "法郎波兰斯U21",
-        "法郎波蘭斯U21",
+        "中国女足U15",
+        "中國女足U15",
         "",
-        "FC列日U21",
-        "FC列日U21",
+        "韩国女足U15",
+        "韓國女足U15",
         "",
-        "03:00",
-        "2026,11,1,04,07,41",
-        "3",
-        "2",
-        "1",
+        "14:30",
+        "2026,11,1,14,30,00",
         "0",
         "0",
+        "0",
+        "",
+        "",
         "0",
         "0"
       ]
@@ -68,19 +67,19 @@
       {
         "length": 69,
         "fields": [
-          "3118117",
-          "#E910A0",
-          "洪都后备",
-          "洪都后備",
+          "3118892",
+          "#950000",
+          "印孟超",
+          "印孟超",
           "",
-          "独立CA后备队",
-          "獨立CA後備隊",
+          "KSA青年",
+          "KSA青年",
           "",
-          "帕兰德森后备队",
-          "帕蘭德森後備隊",
+          "CFCI U19",
+          "CFCI U19",
           "",
-          "05:00",
-          "2026,11,1,05,00,00",
+          "14:30",
+          "2026,11,1,14,30,00",
           "0",
           "0",
           "0",
@@ -105,19 +104,93 @@
       {
         "length": 69,
         "fields": [
-          "3118118",
-          "#E910A0",
-          "洪都后备",
-          "洪都后備",
+          "3118034",
+          "#081428",
+          "东亚女U15",
+          "東亞女U15",
           "",
-          "CD马拉顿后备",
-          "CD馬拉頓后備",
+          "中国女足U15",
+          "中國女足U15",
           "",
-          "科马亚瓜创世纪后备队",
-          "科马亚瓜创世纪後備隊",
+          "韩国女足U15",
+          "韓國女足U15",
           "",
-          "05:00",
-          "2026,11,1,05,00,00",
+          "14:30",
+          "2026,11,1,14,30,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "/cn/CupMatch.aspx?SclassID=2911"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3116757",
+          "#4666bb",
+          "国际友谊",
+          "國際友誼",
+          "",
+          "泰国女足",
+          "泰國女足",
+          "",
+          "马拉维女足",
+          "馬拉維女足",
+          "",
+          "15:00",
+          "2026,11,1,15,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "49",
+          "153",
+          "1",
+          "0",
+          "",
+          "",
+          "True",
+          "-2",
+          "",
+          "/cn/CupMatch.aspx?SclassID=1366"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3118889",
+          "#006666",
+          "埃塞高女联",
+          "埃塞高女聯",
+          "",
+          "沃莱塔迪查女足",
+          "沃萊塔迪查女足",
+          "",
+          "莱米库拉女足",
+          "萊米庫拉女足",
+          "",
+          "15:00",
+          "2026,11,1,15,00,00",
           "0",
           "0",
           "0",
@@ -142,19 +215,19 @@
       {
         "length": 69,
         "fields": [
-          "3118119",
-          "#E910A0",
-          "洪都后备",
-          "洪都后備",
+          "3116974",
+          "#9DA901",
+          "印班超",
+          "印班超",
           "",
-          "奥兰乔FC后备",
-          "奧蘭喬FC后備",
+          "帕里克玛",
+          "帕里克瑪",
           "",
-          "摩塔瓜后备队",
-          "摩塔瓜後備隊",
+          "科达古FC",
+          "科達古FC",
           "",
-          "05:00",
-          "2026,11,1,05,00,00",
+          "15:55",
+          "2026,11,1,15,55,00",
           "0",
           "0",
           "0",
@@ -179,19 +252,19 @@
       {
         "length": 69,
         "fields": [
-          "3118120",
-          "#E910A0",
-          "洪都后备",
-          "洪都后備",
+          "3117964",
+          "#9DA901",
+          "印班超",
+          "印班超",
           "",
-          "洛沃斯墨后备队",
-          "洛沃斯墨後備隊",
+          "鲁根FC",
+          "魯特斯FC",
           "",
-          "胡蒂卡尔帕后备",
-          "胡蒂卡爾帕后備",
+          "斯图拉德",
+          "斯圖拉德",
           "",
-          "05:00",
-          "2026,11,1,05,00,00",
+          "16:00",
+          "2026,11,1,16,00,00",
           "0",
           "0",
           "0",
@@ -216,19 +289,19 @@
       {
         "length": 69,
         "fields": [
-          "3118121",
-          "#E910A0",
-          "洪都后备",
-          "洪都后備",
+          "3118938",
+          "#4666bb",
+          "国际友谊",
+          "國際友誼",
           "",
-          "乔洛马后备队",
-          "喬洛馬後備隊",
+          "吉尔吉斯斯坦女足U20",
+          "吉爾吉斯斯坦女足U20",
           "",
-          "伊斯柏纳后备队",
-          "伊斯柏納後備隊",
+          "俄罗斯女足U17",
+          "俄羅斯女足U17",
           "",
-          "05:00",
-          "2026,11,1,05,00,00",
+          "16:00",
+          "2026,11,1,16,00,00",
           "0",
           "0",
           "0",
@@ -240,32 +313,32 @@
           "0",
           "",
           "",
+          "1",
           "0",
-          "0",
           "",
           "",
           "",
           "",
           "",
-          ""
+          "/cn/CupMatch.aspx?SclassID=1366"
         ]
       },
       {
         "length": 69,
         "fields": [
-          "3118860",
-          "#E910A0",
-          "洪都后备",
-          "洪都后備",
+          "3116969",
+          "#9DA8A0",
+          "孟加拉杯",
+          "孟加拉盃",
           "",
-          "CD奥林匹亚后备队",
-          "CD奧林匹亞後備隊",
+          "孟加拉国警察<font color=#880000>(中)</font>",
+          "孟加拉國警察<font color=#880000>(中)</font>",
           "",
-          "罗查星后备队",
-          "羅查星後備隊",
+          "穆罕默德SC",
+          "穆罕默德SC",
           "",
-          "05:00",
-          "2026,11,1,05,00,00",
+          "16:30",
+          "2026,11,1,16,30,00",
           "0",
           "0",
           "0",
@@ -281,82 +354,8 @@
           "0",
           "",
           "",
-          "",
-          "",
-          "",
-          ""
-        ]
-      },
-      {
-        "length": 69,
-        "fields": [
-          "3118139",
-          "#CC6633",
-          "巴圣女杯",
-          "巴聖女杯",
-          "",
-          "华斯高女足U20",
-          "華斯高女足U20",
-          "",
-          "鲁马女足U20",
-          "魯馬女足U20",
-          "",
-          "05:00",
-          "2026,11,1,05,00,00",
+          "True",
           "0",
-          "0",
-          "0",
-          "",
-          "",
-          "0",
-          "0",
-          "0",
-          "0",
-          "",
-          "",
-          "0",
-          "0",
-          "",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ]
-      },
-      {
-        "length": 69,
-        "fields": [
-          "3118107",
-          "#1899BB",
-          "巴法杯",
-          "巴法杯",
-          "",
-          "维拉里尔 CE",
-          "維拉里爾 CE",
-          "",
-          "CEFAT蒂罗尔",
-          "特爾",
-          "",
-          "06:00",
-          "2026,11,1,06,00,00",
-          "0",
-          "0",
-          "0",
-          "",
-          "",
-          "0",
-          "0",
-          "0",
-          "0",
-          "",
-          "",
-          "0",
-          "0",
-          "",
-          "",
-          "",
-          "",
           "",
           ""
         ]
@@ -364,46 +363,69 @@
     ],
     "pending_dom": [
       {
-        "id": "3118117",
-        "html": "<tr align=\"center\" id=\"tr1_3118117\" bgcolor=\"#FFFDF3\" index=\"30\" style=\"height:18px;display:none\" odds=\"\"><td><input type=\"checkbox\" class=\"inp\" id=\"chk_3118117\"></td><td bgcolor=\"#E910A0\" style=\"color:white;\"><span>洪都后备</span></td><td align=\"center\" id=\"mt_3118117\">05:00</td><td align=\"center\" id=\"time_3118117\" class=\"td_status\"></td><td align=\"right\"><span id=\"horder_3118117\"></span><a id=\"yellow1_3118117\"></a><a id=\"redcard1_3118117\"></a>独立CA (后备)</td><td aloc=\"3118117\" onclick=\"showgoallist(3118117)\" class=\"td_score\" onmouseover=\"showdetail(this,event,3)\" onmouseout=\"hiddendetail()\">-</td><td align=\"left\">帕兰德森 (后备)<a id=\"redcard2_3118117\"></a><a id=\"yellow2_3118117\"></a><span id=\"gorder_3118117\"></span></td><td style=\"cursor:pointer;\"><span class=\"td_half\" aloc=\"3118117\" onmouseover=\"showSBCorner(this,event)\" onmouseout=\"hiddenSbCorner()\" style=\"display:none\">-</span><br><span class=\"td_half\" aloc=\"3118117\" onmouseover=\"showpaulu(this,event,3)\" onmouseout=\"hiddendetail()\">-</span></td><td><a style=\"display:block;\" href=\"javascript:void(0)\" onclick=\"openFlash(3118117)\" title=\"现场分析\"><img src=\"images/ant/show_info.png\"></a></td><td class=\"icons2\"><span><a href=\"javascript:\" onclick=\"analysis(3118117)\" title=\"数据分析\">析</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"AsianOdds(3118117);\" title=\"亚让\">亚</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"TotalOdds(3118117);\" title=\"进球数\">大</a> <a href=\"javascript:EuropeOdds(3118117)\" title=\"胜平负\">欧</a>&nbsp;</span></td><td><a href=\"javascript:addConcern(3118117,10);\" title=\"添加置顶\"><img src=\"image/unTop.png\"></a></td></tr>"
+        "id": "3118892",
+        "html": "<tr align=\"center\" id=\"tr1_3118892\" bgcolor=\"#F0F0F0\" index=\"1\" style=\"height:18px;display:none\" odds=\"\"><td><input type=\"checkbox\" class=\"inp\" id=\"chk_3118892\"></td><td bgcolor=\"#950000\" style=\"color:white;\"><span>印孟超</span></td><td align=\"center\" id=\"mt_3118892\">14:30</td><td align=\"center\" id=\"time_3118892\" class=\"td_status\"></td><td align=\"right\"><span id=\"horder_3118892\"></span><a id=\"yellow1_3118892\"></a><a id=\"redcard1_3118892\"></a>KSA青年</td><td aloc=\"3118892\" onclick=\"showgoallist(3118892)\" class=\"td_score\" onmouseover=\"showdetail(this,event,3)\" onmouseout=\"hiddendetail()\">-</td><td align=\"left\">CFCI U19<a id=\"redcard2_3118892\"></a><a id=\"yellow2_3118892\"></a><span id=\"gorder_3118892\"></span></td><td style=\"cursor:pointer;\"><span class=\"td_half\" aloc=\"3118892\" onmouseover=\"showSBCorner(this,event)\" onmouseout=\"hiddenSbCorner()\" style=\"display:none\">-</span><br><span class=\"td_half\" aloc=\"3118892\" onmouseover=\"showpaulu(this,event,3)\" onmouseout=\"hiddendetail()\">-</span></td><td><span><img style=\"height:0px;width:10px\"></span></td><td class=\"icons2\"><span><a href=\"javascript:\" onclick=\"analysis(3118892)\" title=\"数据分析\">析</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"AsianOdds(3118892);\" title=\"亚让\">亚</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"TotalOdds(3118892);\" title=\"进球数\">大</a> <a href=\"javascript:EuropeOdds(3118892)\" title=\"胜平负\">欧</a>&nbsp;</span></td><td><a href=\"javascript:addConcern(3118892,10);\" title=\"添加置顶\"><img src=\"image/unTop.png\"></a></td></tr>"
       },
       {
-        "id": "3118118",
-        "html": "<tr align=\"center\" id=\"tr1_3118118\" bgcolor=\"#F0F0F0\" index=\"31\" style=\"height:18px;display:none\" odds=\"\"><td><input type=\"checkbox\" class=\"inp\" id=\"chk_3118118\"></td><td bgcolor=\"#E910A0\" style=\"color:white;\"><span>洪都后备</span></td><td align=\"center\" id=\"mt_3118118\">05:00</td><td align=\"center\" id=\"time_3118118\" class=\"td_status\"></td><td align=\"right\"><span id=\"horder_3118118\"></span><a id=\"yellow1_3118118\"></a><a id=\"redcard1_3118118\"></a>CD马拉顿 (后备)</td><td aloc=\"3118118\" onclick=\"showgoallist(3118118)\" class=\"td_score\" onmouseover=\"showdetail(this,event,3)\" onmouseout=\"hiddendetail()\">-</td><td align=\"left\">科马亚瓜创世纪 (后备)<a id=\"redcard2_3118118\"></a><a id=\"yellow2_3118118\"></a><span id=\"gorder_3118118\"></span></td><td style=\"cursor:pointer;\"><span class=\"td_half\" aloc=\"3118118\" onmouseover=\"showSBCorner(this,event)\" onmouseout=\"hiddenSbCorner()\" style=\"display:none\">-</span><br><span class=\"td_half\" aloc=\"3118118\" onmouseover=\"showpaulu(this,event,3)\" onmouseout=\"hiddendetail()\">-</span></td><td><a style=\"display:block;\" href=\"javascript:void(0)\" onclick=\"openFlash(3118118)\" title=\"现场分析\"><img src=\"images/ant/show_info.png\"></a></td><td class=\"icons2\"><span><a href=\"javascript:\" onclick=\"analysis(3118118)\" title=\"数据分析\">析</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"AsianOdds(3118118);\" title=\"亚让\">亚</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"TotalOdds(3118118);\" title=\"进球数\">大</a> <a href=\"javascript:EuropeOdds(3118118)\" title=\"胜平负\">欧</a>&nbsp;</span></td><td><a href=\"javascript:addConcern(3118118,10);\" title=\"添加置顶\"><img src=\"image/unTop.png\"></a></td></tr>"
+        "id": "3118034",
+        "html": "<tr align=\"center\" id=\"tr1_3118034\" bgcolor=\"#FFFDF3\" index=\"2\" style=\"height:18px;display:none\" odds=\"\"><td><input type=\"checkbox\" class=\"inp\" id=\"chk_3118034\"></td><td bgcolor=\"#081428\" style=\"color:white;\"><span><a href=\"http://zq.titan007.com/cn/CupMatch.aspx?SclassID=2911\" target=\"_blank\" title=\"进入资料库\"><font color=\"white\">东亚女U15</font></a></span></td><td align=\"center\" id=\"mt_3118034\">14:30</td><td align=\"center\" id=\"time_3118034\" class=\"td_status\"></td><td align=\"right\"><span id=\"horder_3118034\"></span><a id=\"yellow1_3118034\"></a><a id=\"redcard1_3118034\"></a>中国 U15(女)</td><td aloc=\"3118034\" onclick=\"showgoallist(3118034)\" class=\"td_score\" onmouseover=\"showdetail(this,event,3)\" onmouseout=\"hiddendetail()\">-</td><td align=\"left\">韩国 U15(女)<a id=\"redcard2_3118034\"></a><a id=\"yellow2_3118034\"></a><span id=\"gorder_3118034\"></span></td><td style=\"cursor:pointer;\"><span class=\"td_half\" aloc=\"3118034\" onmouseover=\"showSBCorner(this,event)\" onmouseout=\"hiddenSbCorner()\" style=\"display:none\">-</span><br><span class=\"td_half\" aloc=\"3118034\" onmouseover=\"showpaulu(this,event,3)\" onmouseout=\"hiddendetail()\">-</span></td><td><span><img style=\"height:0px;width:10px\"></span></td><td class=\"icons2\"><span><a href=\"javascript:\" onclick=\"analysis(3118034)\" title=\"数据分析\">析</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"AsianOdds(3118034);\" title=\"亚让\">亚</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"TotalOdds(3118034);\" title=\"进球数\">大</a> <a href=\"javascript:EuropeOdds(3118034)\" title=\"胜平负\">欧</a>&nbsp;</span></td><td><a href=\"javascript:addConcern(3118034,10);\" title=\"添加置顶\"><img src=\"image/unTop.png\"></a></td></tr>"
       }
     ],
     "flash_type": "object",
-    "odds_group_count": 129,
+    "odds_group_count": 145,
     "odds_example": {
-      "id": "3069789",
-      "entries": 3,
+      "id": "3116757",
+      "entries": 2,
       "first": {
-        "ID": "3_1_0_3",
-        "stateInfo": "<span class=\"red\">66</span>",
-        "homeScore": 1,
+        "ID": "1_0_0_0",
+        "stateInfo": "<span class=\"green\">早</span>",
+        "homeScore": 0,
         "guestScore": 0,
-        "showScore": "1:0",
-        "oddsID_h": "82039904",
-        "homeOdds_f": "0.76",
-        "letgoal_f": "半/一",
-        "guestOdds_f": "1.06",
-        "homeOdds": "0.98",
-        "letgoal": "半/一",
-        "guestOdds": "0.84",
-        "oddsID_t": "82039905",
-        "upOdds_f": "0.89",
-        "totalScore_f": "2.5/3",
-        "downOdds_f": "0.91",
-        "upOdds": "0.80",
-        "totalScore": "2/2.5",
-        "downOdds": "1.00"
+        "showScore": "&nbsp;",
+        "oddsID_h": "82043775",
+        "homeOdds_f": "0.75",
+        "letgoal_f": "<font color='red'>*</font>两球",
+        "guestOdds_f": "0.95",
+        "homeOdds": "0.75",
+        "letgoal": "<font color='red'>*</font>两球",
+        "guestOdds": "0.95",
+        "oddsID_t": "82043777",
+        "upOdds_f": "0.82",
+        "totalScore_f": "3.5/4",
+        "downOdds_f": "0.88",
+        "upOdds": "0.82",
+        "totalScore": "3.5/4",
+        "downOdds": "0.88"
       }
     },
     "euro_probe": null,
-    "euro_candidates": 13,
+    "euro_candidates": 295,
     "euro_success": 0,
     "market_results": {
-      "3118117": {
+      "3003973": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3117964": {
         "euro": {
           "preferred_rows": 0,
           "fallback_rows": 0,
@@ -426,7 +448,7 @@
           "later_visible_rows": 0
         }
       },
-      "3118118": {
+      "3118938": {
         "euro": {
           "preferred_rows": 0,
           "fallback_rows": 0,
@@ -449,7 +471,76 @@
           "later_visible_rows": 0
         }
       },
-      "3118119": {
+      "3085407": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3085408": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3116969": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3116970": {
         "euro": {
           "preferred_rows": 0,
           "fallback_rows": 0,
@@ -472,99 +563,7 @@
           "later_visible_rows": 0
         }
       },
-      "3118120": {
-        "euro": {
-          "preferred_rows": 0,
-          "fallback_rows": 0,
-          "outcome": "row_missing"
-        },
-        "asian": {
-          "preferred_rows": 2,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 2,
-          "later_visible_rows": 0
-        },
-        "ou": {
-          "preferred_rows": 2,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 2,
-          "later_visible_rows": 0
-        }
-      },
-      "3118121": {
-        "euro": {
-          "preferred_rows": 0,
-          "fallback_rows": 0,
-          "outcome": "row_missing"
-        },
-        "asian": {
-          "preferred_rows": 2,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 2,
-          "later_visible_rows": 0
-        },
-        "ou": {
-          "preferred_rows": 2,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 2,
-          "later_visible_rows": 0
-        }
-      },
-      "3118139": {
-        "euro": {
-          "preferred_rows": 0,
-          "fallback_rows": 0,
-          "outcome": "row_missing"
-        },
-        "asian": {
-          "preferred_rows": 2,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 2,
-          "later_visible_rows": 0
-        },
-        "ou": {
-          "preferred_rows": 2,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 2,
-          "later_visible_rows": 0
-        }
-      },
-      "3118860": {
-        "euro": {
-          "preferred_rows": 0,
-          "fallback_rows": 0,
-          "outcome": "row_missing"
-        },
-        "asian": {
-          "preferred_rows": 2,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 2,
-          "later_visible_rows": 0
-        },
-        "ou": {
-          "preferred_rows": 2,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 2,
-          "later_visible_rows": 0
-        }
-      },
-      "3118107": {
+      "3116971": {
         "euro": {
           "preferred_rows": 0,
           "fallback_rows": 0,
@@ -590,22 +589,23 @@
     },
     "detail_pages_requested": 24
   },
+  "collection_method": "browser_loaded_public_source",
   "aiscore_backup_state": "disabled_after_hosted_access_challenge",
-  "feed_fixture_count": 253,
-  "feed_market_count": 129,
-  "window_fixture_count": 199,
+  "feed_fixture_count": 315,
+  "feed_market_count": 145,
+  "window_fixture_count": 295,
   "complete_odds_count": 0,
   "selected_count": 0,
   "message": "Fewer than three scheduled matches have all opening/current Titan odds; AI analysis not run.",
   "quality": {
     "status": "blocked",
-    "checked_at": "2026-12-01T04:41:44+08:00",
+    "checked_at": "2026-12-01T13:08:42+08:00",
     "ai_attempts": 0,
     "repairs": 0,
     "errors": 1,
     "publish_allowed": false
   },
-  "github_run_id": "46508700276",
+  "github_run_id": "46580677207",
   "telegram": "not_configured",
-  "finished_at": "2026-11-30T20:41:44.071790+00:00"
+  "finished_at": "2026-12-01T05:08:42.399792+00:00"
 }
