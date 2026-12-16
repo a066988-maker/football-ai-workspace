@@ -99,7 +99,7 @@
       "away": "万隆U20",
       "kickoff": "2026-12-16T16:00+08:00",
       "state": 0,
-      "source_url": "https://zq.titan007.com/analysis/3120725cn.htm",
+      "source_url": "https://bf.titan007.com/detail/3120725.htm",
       "has_complete_odds": false
     },
     {
@@ -689,7 +689,7 @@
       "away": "3K FC",
       "kickoff": "2026-12-16T20:00+08:00",
       "state": 0,
-      "source_url": "https://zq.titan007.com/analysis/3070895cn.htm",
+      "source_url": "https://bf.titan007.com/detail/3070895.htm",
       "has_complete_odds": false
     },
     {
@@ -989,7 +989,7 @@
       "away": "勒奥帕德",
       "kickoff": "2026-12-16T21:00+08:00",
       "state": 0,
-      "source_url": "https://zq.titan007.com/analysis/3070869cn.htm",
+      "source_url": "https://bf.titan007.com/detail/3070869.htm",
       "has_complete_odds": false
     },
     {
@@ -1230,16 +1230,6 @@
       "kickoff": "2026-12-16T22:30+08:00",
       "state": 0,
       "source_url": "https://zq.titan007.com/analysis/3123698cn.htm",
-      "has_complete_odds": false
-    },
-    {
-      "id": "3123765",
-      "league": "冈比亚甲",
-      "home": "塔林丁联",
-      "away": "冈比亚武装部队",
-      "kickoff": "2026-12-16T22:30+08:00",
-      "state": 0,
-      "source_url": "https://zq.titan007.com/analysis/3123765cn.htm",
       "has_complete_odds": false
     },
     {
@@ -1640,6 +1630,16 @@
       "kickoff": "2026-12-17T00:30+08:00",
       "state": 0,
       "source_url": "https://zq.titan007.com/analysis/3123676cn.htm",
+      "has_complete_odds": false
+    },
+    {
+      "id": "3123765",
+      "league": "冈比亚甲",
+      "home": "塔林丁联",
+      "away": "冈比亚武装部队",
+      "kickoff": "2026-12-17T00:30+08:00",
+      "state": 0,
+      "source_url": "https://zq.titan007.com/analysis/3123765cn.htm",
       "has_complete_odds": false
     },
     {
@@ -2473,16 +2473,6 @@
       "has_complete_odds": false
     },
     {
-      "id": "3123115",
-      "league": "玻利甲",
-      "home": "波托西矿工足球俱乐部",
-      "away": "学术DB",
-      "kickoff": "2026-12-17T05:00+08:00",
-      "state": 0,
-      "source_url": "https://zq.titan007.com/analysis/3123115cn.htm",
-      "has_complete_odds": false
-    },
-    {
       "id": "3123664",
       "league": "西青U19",
       "home": "阿科德迪U19",
@@ -2520,6 +2510,16 @@
       "kickoff": "2026-12-17T06:00+08:00",
       "state": 0,
       "source_url": "https://zq.titan007.com/analysis/3123756cn.htm",
+      "has_complete_odds": false
+    },
+    {
+      "id": "3123115",
+      "league": "玻利甲",
+      "home": "波托西矿工足球俱乐部",
+      "away": "学术DB",
+      "kickoff": "2026-12-17T07:00+08:00",
+      "state": 0,
+      "source_url": "https://zq.titan007.com/analysis/3123115cn.htm",
       "has_complete_odds": false
     },
     {
