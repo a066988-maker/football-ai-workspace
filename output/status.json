@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:45:39+08:00",
+  "updated_at": "2026-12-20T01:59:59+08:00",
   "status": "insufficient_verified_odds",
   "window_start": "2026-12-19T16:00+08:00",
   "window_end": "2026-12-20T08:00+08:00",
@@ -15,51 +15,51 @@
     "title": "足球比分_足球直播_足球比分直播-新球体育-球探体育",
     "homepage_error": null,
     "dated_candidates": 845,
-    "homepage_candidates": 441,
+    "homepage_candidates": 44,
     "browser_rows": 750,
     "browser_market_arrays": 0,
     "schedule_sample": [
       [
-        "3098619",
-        "#28AAC6",
-        "沙地乙",
-        "沙地乙",
+        "3048757",
+        "#b00900",
+        "西丁",
+        "西丁",
         "",
-        "阿沙希尔",
-        "阿沙希爾",
+        "奇迪戈",
+        "奇迪戈",
         "",
-        "萨法KSA",
-        "薩法KSA",
+        "阿泰利科",
+        "阿泰利科",
         "",
-        "19:55",
-        "2026,11,19,21,04,04",
+        "00:00",
+        "2026,11,20,01,13,36",
         "3",
-        "1",
-        "2",
-        "1",
         "0",
-        "1",
+        "0",
+        "0",
+        "0",
+        "0",
         "0"
       ],
       [
-        "3019232",
-        "#CA00CA",
-        "德乙",
-        "德乙",
+        "3074590",
+        "#737300",
+        "乌干超",
+        "烏干超",
         "",
-        "卡尔斯鲁厄",
-        "卡斯魯厄",
+        "人民国防军",
+        "人民國防軍",
         "",
-        "德累斯顿",
-        "特雷斯登",
+        "布莱克电力",
+        "布萊克電力",
         "",
-        "20:00",
-        "2026,11,19,21,03,33",
+        "00:00",
+        "2026,11,20,01,12,33",
         "3",
-        "3",
-        "4",
-        "1",
         "2",
+        "2",
+        "1",
+        "1",
         "0",
         "0"
       ]
@@ -68,93 +68,19 @@
       {
         "length": 69,
         "fields": [
-          "3112668",
-          "#0099cc",
-          "伊朗超",
-          "伊朗超",
+          "3023557",
+          "#006665",
+          "葡超",
+          "葡超",
           "",
-          "沙赫尔巴巴克",
-          "沙赫爾巴巴克",
+          "艾华卡",
+          "艾華卡",
           "",
-          "大不里士拖拉机",
-          "泰拉克托",
+          "吉维森特",
+          "基維辛迪",
           "",
-          "21:45",
-          "2026,11,19,21,45,00",
-          "0",
-          "0",
-          "0",
-          "",
-          "",
-          "0",
-          "0",
-          "0",
-          "0",
-          "18",
-          "4",
-          "0",
-          "0",
-          "",
-          "",
-          "",
-          "",
-          "",
-          "/cn/SubLeague.aspx?SclassID=279"
-        ]
-      },
-      {
-        "length": 69,
-        "fields": [
-          "2993912",
-          "#0088FF",
-          "意甲",
-          "意甲",
-          "",
-          "萨索洛",
-          "莎索羅",
-          "",
-          "帕尔马",
-          "帕爾馬",
-          "",
-          "22:00",
-          "2026,11,19,22,00,00",
-          "0",
-          "0",
-          "0",
-          "",
-          "",
-          "0",
-          "0",
-          "0",
-          "0",
-          "17",
-          "18",
-          "1",
-          "2",
-          "澳门有线34 香港NOW638",
-          "1",
-          "True",
-          "0.75",
-          "",
-          "/cn/SubLeague.aspx?SclassID=34"
-        ]
-      },
-      {
-        "length": 69,
-        "fields": [
-          "3040876",
-          "#66CCFF",
-          "意乙",
-          "意乙",
-          "",
-          "贝内文托",
-          "賓尼雲圖",
-          "",
-          "比萨",
-          "比薩",
-          "",
-          "22:00",
-          "2026,11,19,22,00,00",
+          "02:00",
+          "2026,11,20,02,00,00",
           "0",
           "0",
           "0",
@@ -165,7 +91,44 @@
           "0",
           "0",
           "9",
-          "8",
+          "7",
+          "1",
+          "2",
+          "",
+          "1",
+          "True",
+          "0",
+          "",
+          "/cn/SubLeague.aspx?SclassID=23"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3036505",
+          "#8C8A64",
+          "希腊超",
+          "希臘超",
+          "",
+          "基菲萨",
+          "基菲薩",
+          "",
+          "阿特罗米托斯",
+          "艾杜美圖斯",
+          "",
+          "02:00",
+          "2026,11,20,02,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "7",
+          "13",
           "1",
           "2",
           "",
@@ -173,25 +136,99 @@
           "True",
           "0.25",
           "",
-          "/cn/SubLeague.aspx?SclassID=40"
+          "/cn/SubLeague.aspx?SclassID=32"
         ]
       },
       {
         "length": 69,
         "fields": [
-          "3040877",
-          "#66CCFF",
-          "意乙",
-          "意乙",
+          "3083393",
+          "#99CC00",
+          "西协乙",
+          "西協乙",
           "",
-          "凯勒雷斯",
-          "凱勒雷斯",
+          "西班牙人B队",
+          "愛斯賓奴B隊",
           "",
-          "阿维利诺",
-          "艾維連奴",
+          "CE曼雷萨",
+          "CE曼雷薩",
           "",
-          "22:00",
-          "2026,11,19,22,00,00",
+          "02:00",
+          "2026,11,20,02,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "4",
+          "0",
+          "0",
+          "",
+          "",
+          "False",
+          "0.75",
+          "",
+          "/cn/SubLeague.aspx?SclassID=1413"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3083700",
+          "#99CC00",
+          "西协乙",
+          "西協乙",
+          "",
+          "干昆斯",
+          "干昆斯",
+          "",
+          "托尔德西利亚斯",
+          "托爾德西利亞斯",
+          "",
+          "02:00",
+          "2026,11,20,02,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3",
+          "14",
+          "0",
+          "0",
+          "",
+          "",
+          "False",
+          "1",
+          "",
+          "/cn/SubLeague.aspx?SclassID=1413"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3032861",
+          "#1122aa",
+          "阿尔巴超",
+          "阿爾巴超",
+          "",
+          "艾巴辛尼",
+          "艾巴辛尼",
+          "",
+          "图塔杜雷斯",
+          "圖達杜利斯",
+          "",
+          "02:00",
+          "2026,11,20,02,00,00",
           "0",
           "0",
           "0",
@@ -202,33 +239,33 @@
           "0",
           "0",
           "6",
-          "5",
-          "1",
           "2",
+          "0",
+          "0",
           "",
-          "1",
+          "",
           "True",
-          "0.25",
+          "-0.5",
           "",
-          "/cn/SubLeague.aspx?SclassID=40"
+          "/cn/SubLeague.aspx?SclassID=315"
         ]
       },
       {
         "length": 69,
         "fields": [
-          "3040880",
-          "#66CCFF",
-          "意乙",
-          "意乙",
+          "3117118",
+          "#44592A",
+          "马耳杯",
+          "馬爾盃",
           "",
-          "史泰比亚",
-          "斯塔比亞",
+          "比尔泽布瓜<font color=#880000>(中)</font>",
+          "比爾澤布加<font color=#880000>(中)</font>",
           "",
-          "曼托瓦",
-          "曼托瓦",
+          "圣安德鲁斯卢索尔",
+          "聖安德魯斯盧索爾",
           "",
-          "22:00",
-          "2026,11,19,22,00,00",
+          "02:00",
+          "2026,11,20,02,00,00",
           "0",
           "0",
           "0",
@@ -238,108 +275,71 @@
           "0",
           "0",
           "0",
-          "15",
-          "3",
-          "1",
-          "2",
+          "马耳甲11",
+          "马耳乙11",
+          "0",
+          "0",
           "",
-          "1",
-          "True",
-          "-0.25",
           "",
-          "/cn/SubLeague.aspx?SclassID=40"
+          "",
+          "",
+          "",
+          "/cn/CupMatch.aspx?SclassID=657"
         ]
       },
       {
         "length": 69,
         "fields": [
-          "3040881",
-          "#66CCFF",
-          "意乙",
-          "意乙",
+          "3117127",
+          "#44592A",
+          "马耳杯",
+          "馬爾盃",
           "",
-          "维琴察",
-          "維琴察",
+          "FC圣帕特里克",
+          "FC聖巴特里",
           "",
-          "南蒂罗尔",
-          "蘇迪路",
+          "古达加联",
+          "古達加聯",
           "",
-          "22:00",
-          "2026,11,19,22,00,00",
+          "02:00",
+          "2026,11,20,02,00,00",
           "0",
           "0",
-          "0",
-          "",
-          "",
-          "0",
-          "0",
-          "0",
-          "0",
-          "19",
-          "7",
-          "1",
-          "2",
-          "",
-          "1",
-          "True",
           "0",
           "",
-          "/cn/SubLeague.aspx?SclassID=40"
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "马耳甲8",
+          "马耳乙16",
+          "0",
+          "0",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "/cn/CupMatch.aspx?SclassID=657"
         ]
       },
       {
         "length": 69,
         "fields": [
-          "3040882",
-          "#66CCFF",
-          "意乙",
-          "意乙",
+          "3125710",
+          "#00A8A8",
+          "球会友谊",
+          "球會友誼",
           "",
-          "帕多瓦",
-          "帕多瓦",
+          "弗卢米嫩塞德",
+          "富明尼斯費拉",
           "",
-          "切塞纳",
-          "切辛納",
+          "猎鹰俱乐部",
+          "獵鷹俱樂部",
           "",
-          "22:00",
-          "2026,11,19,22,00,00",
-          "0",
-          "0",
-          "0",
-          "",
-          "",
-          "0",
-          "0",
-          "0",
-          "0",
-          "17",
-          "13",
-          "1",
-          "2",
-          "",
-          "1",
-          "True",
-          "-0.25",
-          "",
-          "/cn/SubLeague.aspx?SclassID=40"
-        ]
-      },
-      {
-        "length": 69,
-        "fields": [
-          "3023864",
-          "#0099CC",
-          "葡甲",
-          "葡甲",
-          "",
-          "阿马兰迪",
-          "阿馬蘭特",
-          "",
-          "查维斯",
-          "沙維斯",
-          "",
-          "22:00",
-          "2026,11,19,22,00,00",
+          "02:00",
+          "2026,11,20,02,00,00",
           "0",
           "0",
           "0",
@@ -349,198 +349,60 @@
           "0",
           "0",
           "0",
-          "14",
-          "17",
+          "",
+          "",
           "0",
-          "2",
+          "0",
           "",
-          "1",
-          "True",
-          "0.25",
           "",
-          "/cn/SubLeague.aspx?SclassID=157"
+          "",
+          "",
+          "",
+          "/cn/CupMatch.aspx?SclassID=41"
         ]
       }
     ],
     "pending_dom": [
       {
-        "id": "3112668",
-        "html": "<tr align=\"center\" id=\"tr1_3112668\" bgcolor=\"#FFFDF3\" index=\"184\" style=\"height:18px;display:none\" odds=\"\"><td><input type=\"checkbox\" class=\"inp\" id=\"chk_3112668\"></td><td bgcolor=\"#0099cc\" style=\"color:white;\"><span><a href=\"http://zq.titan007.com/cn/SubLeague.aspx?SclassID=279\" target=\"_blank\" title=\"进入资料库\"><font color=\"white\">伊朗超</font></a></span></td><td align=\"center\" id=\"mt_3112668\">21:45</td><td align=\"center\" id=\"time_3112668\" class=\"td_status\"></td><td align=\"right\"><span id=\"horder_3112668\"></span><a id=\"yellow1_3112668\"></a><a id=\"redcard1_3112668\"></a>沙赫尔巴巴克</td><td aloc=\"3112668\" onclick=\"showgoallist(3112668)\" class=\"td_score\" onmouseover=\"showdetail(this,event,3)\" onmouseout=\"hiddendetail()\">-</td><td align=\"left\">泰拉克托<a id=\"redcard2_3112668\"></a><a id=\"yellow2_3112668\"></a><span id=\"gorder_3112668\"></span></td><td style=\"cursor:pointer;\"><span class=\"td_half\" aloc=\"3112668\" onmouseover=\"showSBCorner(this,event)\" onmouseout=\"hiddenSbCorner()\" style=\"display:none\">-</span><br><span class=\"td_half\" aloc=\"3112668\" onmouseover=\"showpaulu(this,event,3)\" onmouseout=\"hiddendetail()\">-</span></td><td><span><img style=\"height:0px;width:10px\"></span></td><td class=\"icons2\"><span><a href=\"javascript:\" onclick=\"analysis(3112668)\" title=\"数据分析\">析</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"AsianOdds(3112668);\" title=\"亚让\">亚</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"TotalOdds(3112668);\" title=\"进球数\">大</a> <a href=\"javascript:EuropeOdds(3112668)\" title=\"胜平负\">欧</a>&nbsp;</span></td><td><a href=\"javascript:addConcern(3112668,10);\" title=\"添加置顶\"><img src=\"image/unTop.png\"></a></td></tr>"
+        "id": "3023557",
+        "html": "<tr align=\"center\" id=\"tr1_3023557\" bgcolor=\"#FFFDF3\" index=\"76\" style=\"height:18px;display:\" odds=\"\"><td><input type=\"checkbox\" class=\"inp\" id=\"chk_3023557\"></td><td bgcolor=\"#006665\" style=\"color:white;\"><span><a href=\"http://zq.titan007.com/cn/SubLeague.aspx?SclassID=23\" target=\"_blank\" title=\"进入资料库\"><font color=\"white\">葡超</font></a></span></td><td align=\"center\" id=\"mt_3023557\">02:00</td><td align=\"center\" id=\"time_3023557\" class=\"td_status\"></td><td align=\"right\"><span id=\"horder_3023557\"></span><a id=\"yellow1_3023557\"></a><a id=\"redcard1_3023557\"></a>艾华卡</td><td aloc=\"3023557\" onclick=\"showgoallist(3023557)\" class=\"td_score\" onmouseover=\"showdetail(this,event,3)\" onmouseout=\"hiddendetail()\">阵容</td><td align=\"left\">吉尔维森特<a id=\"redcard2_3023557\"></a><a id=\"yellow2_3023557\"></a><span id=\"gorder_3023557\"></span></td><td style=\"cursor:pointer;\"><span class=\"td_half\" aloc=\"3023557\" onmouseover=\"showSBCorner(this,event)\" onmouseout=\"hiddenSbCorner()\" style=\"display:\">-</span><br><span class=\"td_half\" aloc=\"3023557\" onmouseover=\"showpaulu(this,event,3)\" onmouseout=\"hiddendetail()\">-</span></td><td><a style=\"display:block;\" href=\"javascript:void(0)\" onclick=\"openFlash(3023557)\" title=\"现场分析\"><img src=\"images/ant/show_info.png\"></a></td><td class=\"icons2\"><span><a href=\"javascript:\" onclick=\"analysis(3023557)\" title=\"数据分析\">析</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"AsianOdds(3023557);\" title=\"亚让\">亚</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"TotalOdds(3023557);\" title=\"进球数\">大</a> <a href=\"javascript:EuropeOdds(3023557)\" title=\"胜平负\">欧</a><a href=\"javascript:advices(3023557)\" class=\"tjv\" title=\"赛事情报\">荐</a><a href=\"javascript:void(0)\" onclick=\"showgoallist(3023557)\" class=\"liveicon\"><img src=\"images/live.svg\" title=\"高清直播\"></a></span><span id=\"badge_3023557\"><a href=\"https://aiplus.titan007.com/ai/pc/beidan\" target=\"_blank\" class=\"newicons\"><img src=\"/images/AI-icon.svg\" title=\"AI+\"></a><a href=\"//users.titan007.com/member/MatchVIP.aspx?id=3023557&amp;kind=1\" target=\"_blank\" class=\"newicons\"><img src=\"/images/VIP-icon.svg\" title=\"VIP\"></a></span></td><td><a href=\"javascript:addConcern(3023557,10);\" title=\"添加置顶\"><img src=\"image/unTop.png\"></a></td></tr>"
       },
       {
-        "id": "2993912",
-        "html": "<tr align=\"center\" id=\"tr1_2993912\" bgcolor=\"#F0F0F0\" index=\"185\" style=\"height:18px;display:\" odds=\"\"><td><input type=\"checkbox\" class=\"inp\" id=\"chk_2993912\"></td><td bgcolor=\"#0088FF\" style=\"color:white;\"><span><a href=\"http://zq.titan007.com/cn/SubLeague.aspx?SclassID=34\" target=\"_blank\" title=\"进入资料库\"><font color=\"white\">意甲</font></a></span></td><td align=\"center\" id=\"mt_2993912\">22:00</td><td align=\"center\" id=\"time_2993912\" class=\"td_status\"></td><td align=\"right\"><span id=\"horder_2993912\"></span><a id=\"yellow1_2993912\"></a><a id=\"redcard1_2993912\"></a>萨索洛</td><td aloc=\"2993912\" onclick=\"showgoallist(2993912)\" class=\"td_score\" onmouseover=\"showdetail(this,event,3)\" onmouseout=\"hiddendetail()\">阵容</td><td align=\"left\">帕尔马<a id=\"redcard2_2993912\"></a><a id=\"yellow2_2993912\"></a><span id=\"gorder_2993912\"></span></td><td style=\"cursor:pointer;\"><span class=\"td_half\" aloc=\"2993912\" onmouseover=\"showSBCorner(this,event)\" onmouseout=\"hiddenSbCorner()\" style=\"display:\">-</span><br><span class=\"td_half\" aloc=\"2993912\" onmouseover=\"showpaulu(this,event,3)\" onmouseout=\"hiddendetail()\">-</span></td><td><a style=\"display:block;\" href=\"javascript:void(0)\" onclick=\"openFlash(2993912)\" title=\"现场分析\"><img src=\"images/ant/show_info.png\"></a></td><td class=\"icons2\"><span><a href=\"javascript:\" onclick=\"analysis(2993912)\" title=\"数据分析\">析</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"AsianOdds(2993912);\" title=\"亚让\">亚</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"TotalOdds(2993912);\" title=\"进球数\">大</a> <a href=\"javascript:EuropeOdds(2993912)\" title=\"胜平负\">欧</a><a href=\"javascript:advices(2993912)\" class=\"tjv\" title=\"赛事情报\">荐</a><a href=\"javascript:void(0)\" onclick=\"showgoallist(2993912)\" class=\"liveicon\"><img src=\"images/live.svg\" title=\"高清直播\"></a></span><span id=\"badge_2993912\"><a href=\"https://aiplus.titan007.com/ai/pc/beidan\" target=\"_blank\" class=\"newicons\"><img src=\"/images/AI-icon.svg\" title=\"AI+\"></a><a href=\"//users.titan007.com/member/MatchVIP.aspx?id=2993912&amp;kind=1\" target=\"_blank\" class=\"newicons\"><img src=\"/images/VIP-icon.svg\" title=\"VIP\"></a></span></td><td><a href=\"javascript:addConcern(2993912,10);\" title=\"添加置顶\"><img src=\"image/unTop.png\"></a></td></tr>"
+        "id": "3036505",
+        "html": "<tr align=\"center\" id=\"tr1_3036505\" bgcolor=\"#F0F0F0\" index=\"77\" style=\"height:18px;display:\" odds=\"\"><td><input type=\"checkbox\" class=\"inp\" id=\"chk_3036505\"></td><td bgcolor=\"#8C8A64\" style=\"color:white;\"><span><a href=\"http://zq.titan007.com/cn/SubLeague.aspx?SclassID=32\" target=\"_blank\" title=\"进入资料库\"><font color=\"white\">希腊超</font></a></span></td><td align=\"center\" id=\"mt_3036505\">02:00</td><td align=\"center\" id=\"time_3036505\" class=\"td_status\"></td><td align=\"right\"><span id=\"horder_3036505\"></span><a id=\"yellow1_3036505\"></a><a id=\"redcard1_3036505\"></a>基菲西亚</td><td aloc=\"3036505\" onclick=\"showgoallist(3036505)\" class=\"td_score\" onmouseover=\"showdetail(this,event,3)\" onmouseout=\"hiddendetail()\">阵容</td><td align=\"left\">阿特罗米托斯<a id=\"redcard2_3036505\"></a><a id=\"yellow2_3036505\"></a><span id=\"gorder_3036505\"></span></td><td style=\"cursor:pointer;\"><span class=\"td_half\" aloc=\"3036505\" onmouseover=\"showSBCorner(this,event)\" onmouseout=\"hiddenSbCorner()\" style=\"display:\">-</span><br><span class=\"td_half\" aloc=\"3036505\" onmouseover=\"showpaulu(this,event,3)\" onmouseout=\"hiddendetail()\">-</span></td><td><a style=\"display:block;\" href=\"javascript:void(0)\" onclick=\"openFlash(3036505)\" title=\"现场分析\"><img src=\"images/ant/show_info.png\"></a></td><td class=\"icons2\"><span><a href=\"javascript:\" onclick=\"analysis(3036505)\" title=\"数据分析\">析</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"AsianOdds(3036505);\" title=\"亚让\">亚</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"TotalOdds(3036505);\" title=\"进球数\">大</a> <a href=\"javascript:EuropeOdds(3036505)\" title=\"胜平负\">欧</a><a href=\"javascript:advices(3036505)\" class=\"tjv\" title=\"赛事情报\">荐</a><a href=\"javascript:void(0)\" onclick=\"showgoallist(3036505)\" class=\"liveicon\"><img src=\"images/live.svg\" title=\"高清直播\"></a></span><span id=\"badge_3036505\"><a href=\"https://aiplus.titan007.com/ai/pc/beidan\" target=\"_blank\" class=\"newicons\"><img src=\"/images/AI-icon.svg\" title=\"AI+\"></a><a href=\"//users.titan007.com/member/MatchVIP.aspx?id=3036505&amp;kind=1\" target=\"_blank\" class=\"newicons\"><img src=\"/images/VIP-icon.svg\" title=\"VIP\"></a></span></td><td><a href=\"javascript:addConcern(3036505,10);\" title=\"添加置顶\"><img src=\"image/unTop.png\"></a></td></tr>"
       }
     ],
     "flash_type": "object",
-    "odds_group_count": 408,
+    "odds_group_count": 413,
     "odds_example": {
-      "id": "3098619",
+      "id": "3040879",
       "entries": 3,
       "first": {
-        "ID": "3_1_0_3",
-        "stateInfo": "<span class=\"red\">47</span>",
+        "ID": "3_1_0_2",
+        "stateInfo": "<span class=\"blue\">中</span>",
         "homeScore": 1,
         "guestScore": 0,
         "showScore": "1:0",
-        "oddsID_h": "82599513",
-        "homeOdds_f": "0.82",
-        "letgoal_f": "平/半",
-        "guestOdds_f": "1.00",
-        "homeOdds": "0.84",
-        "letgoal": "平/半",
-        "guestOdds": "0.98",
-        "oddsID_t": "82599514",
-        "upOdds_f": "0.96",
+        "oddsID_h": "82623063",
+        "homeOdds_f": "1.09",
+        "letgoal_f": "<font color='red'>*</font>平/半",
+        "guestOdds_f": "0.79",
+        "homeOdds": "0.87",
+        "letgoal": "<font color='red'>*</font>半球",
+        "guestOdds": "1.01",
+        "oddsID_t": "82623064",
+        "upOdds_f": "0.77",
         "totalScore_f": "2/2.5",
-        "downOdds_f": "0.84",
-        "upOdds": "1.00",
+        "downOdds_f": "1.09",
+        "upOdds": "0.81",
         "totalScore": "2/2.5",
-        "downOdds": "0.80"
+        "downOdds": "1.05"
       }
     },
     "euro_probe": null,
-    "euro_candidates": 509,
+    "euro_candidates": 47,
     "euro_success": 0,
     "market_results": {
-      "3003999": {
-        "euro": {
-          "preferred_rows": 0,
-          "fallback_rows": 0,
-          "outcome": "row_missing"
-        },
-        "asian": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        },
-        "ou": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        }
-      },
-      "3004004": {
-        "euro": {
-          "preferred_rows": 0,
-          "fallback_rows": 0,
-          "outcome": "row_missing"
-        },
-        "asian": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        },
-        "ou": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        }
-      },
-      "3004006": {
-        "euro": {
-          "preferred_rows": 0,
-          "fallback_rows": 0,
-          "outcome": "row_missing"
-        },
-        "asian": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        },
-        "ou": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        }
-      },
-      "3004005": {
-        "euro": {
-          "preferred_rows": 0,
-          "fallback_rows": 0,
-          "outcome": "row_missing"
-        },
-        "asian": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        },
-        "ou": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        }
-      },
-      "3013811": {
-        "euro": {
-          "preferred_rows": 0,
-          "fallback_rows": 0,
-          "outcome": "row_missing"
-        },
-        "asian": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        },
-        "ou": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        }
-      },
-      "3013808": {
-        "euro": {
-          "preferred_rows": 0,
-          "fallback_rows": 0,
-          "outcome": "row_missing"
-        },
-        "asian": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        },
-        "ou": {
-          "preferred_rows": 3,
-          "fallback_rows": 0,
-          "selector": "preferred",
-          "outcome": "first_row_hidden",
-          "rows_visibility_checked": 3,
-          "later_visible_rows": 0
-        }
-      },
       "3013806": {
         "euro": {
           "preferred_rows": 0,
@@ -564,7 +426,145 @@
           "later_visible_rows": 0
         }
       },
-      "2993912": {
+      "2993906": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3023558": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "2996250": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3074728": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 2,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 2,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 2,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 2,
+          "later_visible_rows": 0
+        }
+      },
+      "3040875": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3074730": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 2,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 2,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 2,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 2,
+          "later_visible_rows": 0
+        }
+      },
+      "3078169": {
         "euro": {
           "preferred_rows": 0,
           "fallback_rows": 0,
@@ -591,21 +591,21 @@
     "detail_pages_requested": 24
   },
   "aiscore_backup_state": "disabled_after_hosted_access_challenge",
-  "feed_fixture_count": 897,
-  "feed_market_count": 408,
-  "window_fixture_count": 668,
+  "feed_fixture_count": 898,
+  "feed_market_count": 413,
+  "window_fixture_count": 779,
   "complete_odds_count": 0,
   "selected_count": 0,
   "message": "Fewer than three scheduled matches have all opening/current Titan odds; AI analysis not run.",
   "quality": {
     "status": "blocked",
-    "checked_at": "2026-12-19T21:46:15+08:00",
+    "checked_at": "2026-12-20T02:00:31+08:00",
     "ai_attempts": 0,
     "repairs": 0,
     "errors": 1,
     "publish_allowed": false
   },
-  "github_run_id": "50494669323",
+  "github_run_id": "50520582021",
   "telegram": "not_configured",
-  "finished_at": "2026-12-19T13:46:15.594318+00:00"
+  "finished_at": "2026-12-19T18:00:31.617040+00:00"
 }
