@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-25T23:24:29+08:00",
-  "github_run_id": "51806505977",
+  "checked_at": "2026-12-26T04:11:24+08:00",
+  "github_run_id": "51841368206",
   "status": "blocked",
   "checks": {
-    "fixture_source": "unavailable",
+    "fixture_source": "schedule_only",
     "asian_and_total_odds": "blocked",
     "gemini_generation": "pending",
     "independent_ai_review": "pending",
@@ -11,7 +11,7 @@
     "poster_and_copy": "pending"
   },
   "errors": [
-    "Fewer than three scheduled matches have all opening/current Titan odds; AI analysis not run."
+    "No validated Titan opening/current odds for this schedule. AI deliberately skipped."
   ],
   "ai_attempts": 0,
   "repairs": [],
