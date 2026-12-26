@@ -1,55 +1,611 @@
 {
-  "updated_at": "2026-12-26T04:10:34+08:00",
-  "status": "schedule_only_no_titan_odds",
-  "window_start": "2026-12-25T16:00+08:00",
-  "window_end": "2026-12-26T08:00+08:00",
-  "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/",
-  "source_note": "ESPN schedule only. Titan odds unavailable; no AI predictions.",
+  "updated_at": "2026-12-26T22:36:37+08:00",
+  "status": "insufficient_verified_odds",
+  "window_start": "2026-12-26T16:00+08:00",
+  "window_end": "2026-12-27T08:00+08:00",
+  "source": "https://bf.titan007.com/football/",
+  "source_note": "Titan007 dated football schedule plus verified public markets when available.",
   "direct_error": "RemoteDisconnected: Remote end closed connection without response",
   "dated_schedule": {
-    "2026-12-25": "URLError: <urlopen error timed out>",
-    "2026-12-26": "URLError: <urlopen error timed out>"
+    "2026-12-26": "355 eligible rows",
+    "2026-12-27": "0 eligible rows"
   },
+  "collection_method": "titan_dated_and_live",
   "browser_diagnostics": {
-    "title": "",
-    "homepage_error": "TimeoutError: Page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://live.titan007.com/\", waiting until \"domcontentloaded\"\n",
-    "dated_candidates": 0,
-    "homepage_candidates": 0,
-    "browser_rows": 0,
+    "title": "足球比分_足球直播_足球比分直播-新球体育-球探体育",
+    "homepage_error": null,
+    "dated_candidates": 355,
+    "homepage_candidates": 192,
+    "browser_rows": 374,
     "browser_market_arrays": 0,
-    "schedule_sample": [],
-    "pending_sample": [],
-    "pending_dom": [],
-    "flash_type": null,
-    "odds_group_count": null,
-    "odds_example": null,
+    "schedule_sample": [
+      [
+        "3130689",
+        "#663333",
+        "埃及甲",
+        "埃及甲",
+        "",
+        "亚历山大石油",
+        "亞歷山大石油",
+        "",
+        "塔拉耶阿莱",
+        "塔拉耶阿莱",
+        "",
+        "20:30",
+        "2026,11,26,21,46,05",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "3132785",
+        "#663333",
+        "埃及甲",
+        "埃及甲",
+        "",
+        "萨马诺德",
+        "薩馬諾德",
+        "",
+        "MS阿加",
+        "MS阿加",
+        "",
+        "20:30",
+        "2026,11,26,21,45,19",
+        "3",
+        "2",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "pending_sample": [
+      {
+        "length": 69,
+        "fields": [
+          "3004012",
+          "#FF3333",
+          "英超",
+          "英超",
+          "",
+          "埃弗顿",
+          "愛華頓",
+          "",
+          "桑德兰",
+          "新特蘭",
+          "",
+          "23:00",
+          "2026,11,26,23,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "14",
+          "16",
+          "1",
+          "3",
+          "香港NOW624",
+          "1",
+          "True",
+          "0.25",
+          "",
+          "/cn/League.aspx?SclassID=36"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3004013",
+          "#FF3333",
+          "英超",
+          "英超",
+          "",
+          "富勒姆",
+          "富咸",
+          "",
+          "布莱顿",
+          "白禮頓",
+          "",
+          "23:00",
+          "2026,11,26,23,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "17",
+          "3",
+          "1",
+          "0",
+          "香港NOW622 香港电视娱乐96",
+          "1",
+          "True",
+          "-0.5",
+          "",
+          "/cn/League.aspx?SclassID=36"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3004015",
+          "#FF3333",
+          "英超",
+          "英超",
+          "",
+          "伊普斯维奇",
+          "葉士域治",
+          "",
+          "布伦特福德",
+          "賓福特",
+          "",
+          "23:00",
+          "2026,11,26,23,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "19",
+          "6",
+          "1",
+          "3",
+          "CCTV5 香港NOW623",
+          "1",
+          "True",
+          "-0.5",
+          "",
+          "/cn/League.aspx?SclassID=36"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3004018",
+          "#FF3333",
+          "英超",
+          "英超",
+          "",
+          "托特纳姆热刺",
+          "熱刺",
+          "",
+          "伯恩茅斯",
+          "般尼茅夫",
+          "",
+          "23:00",
+          "2026,11,26,23,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "12",
+          "11",
+          "1",
+          "3",
+          "香港NOW621",
+          "1",
+          "True",
+          "0.25",
+          "",
+          "/cn/League.aspx?SclassID=36"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3008416",
+          "#cc3300",
+          "英冠",
+          "英冠",
+          "",
+          "布莱克本",
+          "布力般流浪",
+          "",
+          "伯明翰",
+          "伯明翰",
+          "",
+          "23:00",
+          "2026,11,26,23,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "15",
+          "5",
+          "1",
+          "3",
+          "",
+          "1",
+          "True",
+          "-0.5",
+          "",
+          "/cn/SubLeague.aspx?SclassID=37"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3008418",
+          "#cc3300",
+          "英冠",
+          "英冠",
+          "",
+          "查尔顿",
+          "查爾頓",
+          "",
+          "南安普敦",
+          "修咸頓",
+          "",
+          "23:00",
+          "2026,11,26,23,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "17",
+          "6",
+          "1",
+          "3",
+          "",
+          "1",
+          "True",
+          "-0.5",
+          "",
+          "/cn/SubLeague.aspx?SclassID=37"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3008419",
+          "#cc3300",
+          "英冠",
+          "英冠",
+          "",
+          "林肯城",
+          "林肯城",
+          "",
+          "西布罗姆维奇",
+          "西布朗",
+          "",
+          "23:00",
+          "2026,11,26,23,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "19",
+          "3",
+          "1",
+          "3",
+          "",
+          "1",
+          "True",
+          "-0.5",
+          "",
+          "/cn/SubLeague.aspx?SclassID=37"
+        ]
+      },
+      {
+        "length": 69,
+        "fields": [
+          "3008420",
+          "#cc3300",
+          "英冠",
+          "英冠",
+          "",
+          "朴茨茅斯",
+          "樸茨茅夫",
+          "",
+          "沃特福德",
+          "屈福特",
+          "",
+          "23:00",
+          "2026,11,26,23,00,00",
+          "0",
+          "0",
+          "0",
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "14",
+          "20",
+          "1",
+          "3",
+          "",
+          "1",
+          "True",
+          "0.5",
+          "",
+          "/cn/SubLeague.aspx?SclassID=37"
+        ]
+      }
+    ],
+    "pending_dom": [
+      {
+        "id": "3004012",
+        "html": "<tr align=\"center\" id=\"tr1_3004012\" bgcolor=\"#FFFDF3\" index=\"70\" style=\"height:18px;display:\" odds=\"\"><td><input type=\"checkbox\" class=\"inp\" id=\"chk_3004012\"></td><td bgcolor=\"#FF3333\" style=\"color:white;\"><span><a href=\"http://zq.titan007.com/cn/League.aspx?SclassID=36\" target=\"_blank\" title=\"进入资料库\"><font color=\"white\">英超</font></a></span></td><td align=\"center\" id=\"mt_3004012\">23:00</td><td align=\"center\" id=\"time_3004012\" class=\"td_status\"></td><td align=\"right\"><span id=\"horder_3004012\"></span><a id=\"yellow1_3004012\"></a><a id=\"redcard1_3004012\"></a>埃弗顿</td><td aloc=\"3004012\" onclick=\"showgoallist(3004012)\" class=\"td_score\" onmouseover=\"showdetail(this,event,3)\" onmouseout=\"hiddendetail()\">阵容</td><td align=\"left\">桑德兰<a id=\"redcard2_3004012\"></a><a id=\"yellow2_3004012\"></a><span id=\"gorder_3004012\"></span></td><td style=\"cursor:pointer;\"><span class=\"td_half\" aloc=\"3004012\" onmouseover=\"showSBCorner(this,event)\" onmouseout=\"hiddenSbCorner()\" style=\"display:\">-</span><br><span class=\"td_half\" aloc=\"3004012\" onmouseover=\"showpaulu(this,event,3)\" onmouseout=\"hiddendetail()\">-</span></td><td><a style=\"display:block;\" href=\"javascript:void(0)\" onclick=\"openFlash(3004012)\" title=\"现场分析\"><img src=\"images/ant/show_info.png\"></a></td><td class=\"icons2\"><span><a href=\"javascript:\" onclick=\"analysis(3004012)\" title=\"数据分析\">析</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"AsianOdds(3004012);\" title=\"亚让\">亚</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"TotalOdds(3004012);\" title=\"进球数\">大</a> <a href=\"javascript:EuropeOdds(3004012)\" title=\"胜平负\">欧</a><a href=\"javascript:advices(3004012)\" class=\"tjv\" title=\"赛事情报\">荐</a><a href=\"javascript:void(0)\" onclick=\"showgoallist(3004012)\" class=\"liveicon\"><img src=\"images/live.svg\" title=\"高清直播\"></a></span><span id=\"badge_3004012\"><a href=\"https://aiplus.titan007.com/ai/pc/spf\" target=\"_blank\" class=\"newicons\"><img src=\"/images/AI-icon.svg\" title=\"AI+\"></a><a href=\"//users.titan007.com/member/MatchVIP.aspx?id=3004012&amp;kind=1\" target=\"_blank\" class=\"newicons\"><img src=\"/images/VIP-icon.svg\" title=\"VIP\"></a></span></td><td><a href=\"javascript:addConcern(3004012,10);\" title=\"添加置顶\"><img src=\"image/unTop.png\"></a></td></tr>"
+      },
+      {
+        "id": "3004013",
+        "html": "<tr align=\"center\" id=\"tr1_3004013\" bgcolor=\"#F0F0F0\" index=\"71\" style=\"height:18px;display:\" odds=\"\"><td><input type=\"checkbox\" class=\"inp\" id=\"chk_3004013\"></td><td bgcolor=\"#FF3333\" style=\"color:white;\"><span><a href=\"http://zq.titan007.com/cn/League.aspx?SclassID=36\" target=\"_blank\" title=\"进入资料库\"><font color=\"white\">英超</font></a></span></td><td align=\"center\" id=\"mt_3004013\">23:00</td><td align=\"center\" id=\"time_3004013\" class=\"td_status\"></td><td align=\"right\"><span id=\"horder_3004013\"></span><a id=\"yellow1_3004013\"></a><a id=\"redcard1_3004013\"></a>富勒姆</td><td aloc=\"3004013\" onclick=\"showgoallist(3004013)\" class=\"td_score\" onmouseover=\"showdetail(this,event,3)\" onmouseout=\"hiddendetail()\">阵容</td><td align=\"left\">布莱顿<a id=\"redcard2_3004013\"></a><a id=\"yellow2_3004013\"></a><span id=\"gorder_3004013\"></span></td><td style=\"cursor:pointer;\"><span class=\"td_half\" aloc=\"3004013\" onmouseover=\"showSBCorner(this,event)\" onmouseout=\"hiddenSbCorner()\" style=\"display:\">-</span><br><span class=\"td_half\" aloc=\"3004013\" onmouseover=\"showpaulu(this,event,3)\" onmouseout=\"hiddendetail()\">-</span></td><td><a style=\"display:block;\" href=\"javascript:void(0)\" onclick=\"openFlash(3004013)\" title=\"现场分析\"><img src=\"images/ant/show_info.png\"></a></td><td class=\"icons2\"><span><a href=\"javascript:\" onclick=\"analysis(3004013)\" title=\"数据分析\">析</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"AsianOdds(3004013);\" title=\"亚让\">亚</a> <a style=\"cursor:pointer;\" href=\"javascript:\" onclick=\"TotalOdds(3004013);\" title=\"进球数\">大</a> <a href=\"javascript:EuropeOdds(3004013)\" title=\"胜平负\">欧</a><a href=\"javascript:advices(3004013)\" class=\"tjv\" title=\"赛事情报\">荐</a><a href=\"javascript:void(0)\" onclick=\"showgoallist(3004013)\" class=\"liveicon\"><img src=\"images/live.svg\" title=\"高清直播\"></a></span><span id=\"badge_3004013\"><a href=\"//users.titan007.com/member/MatchVIP.aspx?id=3004013&amp;kind=1\" target=\"_blank\" class=\"newicons\"><img src=\"/images/VIP-icon.svg\" title=\"VIP\"></a></span></td><td><a href=\"javascript:addConcern(3004013,10);\" title=\"添加置顶\"><img src=\"image/unTop.png\"></a></td></tr>"
+      }
+    ],
+    "flash_type": "object",
+    "odds_group_count": 238,
+    "odds_example": {
+      "id": "3130689",
+      "entries": 3,
+      "first": {
+        "ID": "3_0_0_1",
+        "stateInfo": "<span class=\"red\">45</span>",
+        "homeScore": 0,
+        "guestScore": 0,
+        "showScore": "0:0",
+        "oddsID_h": "82747268",
+        "homeOdds_f": "1.03",
+        "letgoal_f": "半球",
+        "guestOdds_f": "0.79",
+        "homeOdds": "1.12",
+        "letgoal": "平/半",
+        "guestOdds": "0.71",
+        "oddsID_t": "82747270",
+        "upOdds_f": "0.91",
+        "totalScore_f": "2",
+        "downOdds_f": "0.89",
+        "upOdds": "0.79",
+        "totalScore": "1",
+        "downOdds": "1.01"
+      }
+    },
     "euro_probe": null,
-    "euro_candidates": 0,
+    "euro_candidates": 196,
     "euro_success": 0,
-    "market_results": {},
-    "detail_pages_requested": 0
-  },
-  "collection_method": "espn_auxiliary_schedule_only",
-  "schedule_diagnostics": {
-    "espn_requests": 26,
-    "espn_failures": 0
+    "market_results": {
+      "3004012": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3004013": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3004015": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3004018": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3004014": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3004017": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3008416": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      },
+      "3008418": {
+        "euro": {
+          "preferred_rows": 0,
+          "fallback_rows": 0,
+          "outcome": "row_missing"
+        },
+        "asian": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        },
+        "ou": {
+          "preferred_rows": 3,
+          "fallback_rows": 0,
+          "selector": "preferred",
+          "outcome": "first_row_hidden",
+          "rows_visibility_checked": 3,
+          "later_visible_rows": 0
+        }
+      }
+    },
+    "detail_pages_requested": 24
   },
   "aiscore_backup_state": "disabled_after_hosted_access_challenge",
-  "feed_fixture_count": 0,
-  "feed_market_count": 0,
-  "window_fixture_count": 0,
+  "feed_fixture_count": 380,
+  "feed_market_count": 238,
+  "window_fixture_count": 287,
   "complete_odds_count": 0,
   "selected_count": 0,
   "message": "Fewer than three scheduled matches have all opening/current Titan odds; AI analysis not run.",
   "quality": {
     "status": "blocked",
-    "checked_at": "2026-12-26T04:11:24+08:00",
+    "checked_at": "2026-12-26T22:37:40+08:00",
     "ai_attempts": 0,
     "repairs": 0,
     "errors": 1,
     "publish_allowed": false
   },
-  "github_run_id": "51841368206",
+  "github_run_id": "51962078941",
   "telegram": "not_configured",
-  "finished_at": "2026-12-25T20:11:24.225392+00:00"
+  "finished_at": "2026-12-26T14:37:40.002597+00:00"
 }
