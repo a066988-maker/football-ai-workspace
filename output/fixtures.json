@@ -8,7 +8,7 @@
     "以乙北": 1,
     "以乙南": 3,
     "伊拉甲": 3,
-    "冈比亚超": 3,
+    "冈比亚超": 4,
     "利比亚甲": 2,
     "卡塔杯": 3,
     "卢旺达联": 1,
@@ -18,10 +18,12 @@
     "印度女联": 1,
     "印德联": 1,
     "国际友谊": 1,
+    "坦桑杯": 1,
     "埃及女超": 3,
-    "埃及超": 2,
+    "埃及超": 4,
     "埃塞超": 1,
     "埃塞高女联": 3,
+    "塞内甲": 1,
     "尼日尔杯": 1,
     "尼日超": 10,
     "摩洛女联": 1,
@@ -29,7 +31,7 @@
     "泰足总": 1,
     "澳超": 1,
     "牙买超": 1,
-    "球会友谊": 1,
+    "球会友谊": 2,
     "科特超": 2,
     "约女联": 1,
     "缅甸女联": 1,
@@ -43,7 +45,7 @@
     "英议北": 11,
     "英议南": 12,
     "英议联": 9,
-    "葡超": 2,
+    "葡超": 3,
     "越青锦U19": 7,
     "阿曼杯": 3,
     "阿联U21杯": 4,
@@ -683,6 +685,16 @@
       "has_complete_odds": false
     },
     {
+      "id": "3132777",
+      "league": "球会友谊",
+      "home": "内卡萨",
+      "away": "莫雷利亚",
+      "kickoff": "2026-12-29T00:00+08:00",
+      "state": -1,
+      "source_url": "https://zq.titan007.com/analysis/3132777cn.htm",
+      "has_complete_odds": false
+    },
+    {
       "id": "3133642",
       "league": "冈比亚超",
       "home": "卡尼汾东FC",
@@ -1223,6 +1235,16 @@
       "has_complete_odds": false
     },
     {
+      "id": "3133587",
+      "league": "塞内甲",
+      "home": "国贸",
+      "away": "杜安斯达喀尔",
+      "kickoff": "2026-12-29T00:30+08:00",
+      "state": -1,
+      "source_url": "https://zq.titan007.com/analysis/3133587cn.htm",
+      "has_complete_odds": false
+    },
+    {
       "id": "3075045",
       "league": "以乙南",
       "home": "泽里提拉",
@@ -1313,12 +1335,62 @@
       "has_complete_odds": false
     },
     {
+      "id": "3133641",
+      "league": "冈比亚超",
+      "home": "科利之星",
+      "away": "BST银河",
+      "kickoff": "2026-12-29T01:52+08:00",
+      "state": -1,
+      "source_url": "https://zq.titan007.com/analysis/3133641cn.htm",
+      "has_complete_odds": false
+    },
+    {
+      "id": "3133646",
+      "league": "坦桑杯",
+      "home": "辛巴体育",
+      "away": "世界主义者FC",
+      "kickoff": "2026-12-29T02:01+08:00",
+      "state": -1,
+      "source_url": "https://zq.titan007.com/analysis/3133646cn.htm",
+      "has_complete_odds": false
+    },
+    {
+      "id": "3023571",
+      "league": "葡超",
+      "home": "马里迪莫",
+      "away": "布拉加",
+      "kickoff": "2026-12-29T03:00+08:00",
+      "state": -1,
+      "source_url": "https://zq.titan007.com/analysis/3023571cn.htm",
+      "has_complete_odds": false
+    },
+    {
+      "id": "3059538",
+      "league": "埃及超",
+      "home": "奥林比亚艾卡纳",
+      "away": "佩特捷德",
+      "kickoff": "2026-12-29T03:08+08:00",
+      "state": -1,
+      "source_url": "https://zq.titan007.com/analysis/3059538cn.htm",
+      "has_complete_odds": false
+    },
+    {
+      "id": "3059540",
+      "league": "埃及超",
+      "home": "开罗国民",
+      "away": "艾德瀚德",
+      "kickoff": "2026-12-29T03:08+08:00",
+      "state": -1,
+      "source_url": "https://zq.titan007.com/analysis/3059540cn.htm",
+      "has_complete_odds": false
+    },
+    {
       "id": "3133592",
       "league": "马里甲",
       "home": "CS巴马科",
       "away": "非洲足球精英",
-      "kickoff": "2026-12-29T02:30+08:00",
-      "state": 0,
+      "kickoff": "2026-12-29T03:31+08:00",
+      "state": -1,
       "source_url": "https://zq.titan007.com/analysis/3133592cn.htm",
       "has_complete_odds": false
     },
@@ -1327,8 +1399,8 @@
       "league": "以乙北",
       "home": "伊若尼内瑟",
       "away": "贝特谢安",
-      "kickoff": "2026-12-29T02:35+08:00",
-      "state": 0,
+      "kickoff": "2026-12-29T03:35+08:00",
+      "state": -1,
       "source_url": "https://zq.titan007.com/analysis/3074742cn.htm",
       "has_complete_odds": false
     },
@@ -1337,19 +1409,9 @@
       "league": "以乙南",
       "home": "亚夫涅英",
       "away": "马哈尼耶侯达",
-      "kickoff": "2026-12-29T02:40+08:00",
-      "state": 0,
+      "kickoff": "2026-12-29T03:44+08:00",
+      "state": -1,
       "source_url": "https://zq.titan007.com/analysis/3075043cn.htm",
-      "has_complete_odds": false
-    },
-    {
-      "id": "3023570",
-      "league": "葡超",
-      "home": "吉维森特",
-      "away": "阿罗卡",
-      "kickoff": "2026-12-29T02:45+08:00",
-      "state": 0,
-      "source_url": "https://zq.titan007.com/analysis/3023570cn.htm",
       "has_complete_odds": false
     },
     {
@@ -1357,19 +1419,19 @@
       "league": "以乙南",
       "home": "SC阿什杜德马卡比",
       "away": "艾佐尔夏普尔",
-      "kickoff": "2026-12-29T02:45+08:00",
-      "state": 0,
+      "kickoff": "2026-12-29T03:48+08:00",
+      "state": -1,
       "source_url": "https://zq.titan007.com/analysis/3075044cn.htm",
       "has_complete_odds": false
     },
     {
-      "id": "3023569",
+      "id": "3023570",
       "league": "葡超",
-      "home": "波尔图",
-      "away": "葡萄牙国民",
-      "kickoff": "2026-12-29T04:45+08:00",
-      "state": 0,
-      "source_url": "https://zq.titan007.com/analysis/3023569cn.htm",
+      "home": "吉维森特",
+      "away": "阿罗卡",
+      "kickoff": "2026-12-29T03:49+08:00",
+      "state": -1,
+      "source_url": "https://zq.titan007.com/analysis/3023570cn.htm",
       "has_complete_odds": false
     },
     {
@@ -1379,7 +1441,17 @@
       "away": "普埃布拉",
       "kickoff": "2026-12-29T05:00+08:00",
       "state": 0,
-      "source_url": "https://zq.titan007.com/analysis/3132778cn.htm",
+      "source_url": "https://bf.titan007.com/detail/3132778.htm",
+      "has_complete_odds": false
+    },
+    {
+      "id": "3023569",
+      "league": "葡超",
+      "home": "波尔图",
+      "away": "葡萄牙国民",
+      "kickoff": "2026-12-29T05:49+08:00",
+      "state": -1,
+      "source_url": "https://zq.titan007.com/analysis/3023569cn.htm",
       "has_complete_odds": false
     },
     {
@@ -1387,8 +1459,8 @@
       "league": "牙买超",
       "home": "特鲁朱伊斯",
       "away": "磨力尼斯联",
-      "kickoff": "2026-12-29T06:05+08:00",
-      "state": 0,
+      "kickoff": "2026-12-29T07:07+08:00",
+      "state": -1,
       "source_url": "https://zq.titan007.com/analysis/3127425cn.htm",
       "has_complete_odds": false
     }
