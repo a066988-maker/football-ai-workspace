@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-31T23:55:56+08:00",
-  "github_run_id": "52994505729",
+  "checked_at": "2027-01-01T05:05:16+08:00",
+  "github_run_id": "53038028738",
   "status": "blocked",
   "checks": {
-    "fixture_source": "pending",
-    "asian_and_total_odds": "pending",
+    "fixture_source": "unavailable",
+    "asian_and_total_odds": "blocked",
     "gemini_generation": "pending",
     "independent_ai_review": "pending",
     "scores_and_language": "pending",
     "poster_and_copy": "pending"
   },
   "errors": [
-    "Source QA: match 1: missing source-labelled opening 1X2 prices; match 1: opening/current bookmaker provenance unverified; match 2: missing source-labelled opening 1X2 prices; match 2: opening/current bookmaker provenance unverified; match 3: missing source-labelled opening 1X2 prices; match 3: opening/current bookmaker provenance unverified; match 4: missing "
+    "Fewer than three scheduled matches have all opening/current Titan odds; AI analysis not run."
   ],
   "ai_attempts": 0,
   "repairs": [],
