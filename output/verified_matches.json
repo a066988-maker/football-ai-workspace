@@ -1,0 +1,150 @@
+{
+  "source": "Titan007 live public football feed",
+  "verified_at": "2026-12-31T23:55:12+08:00",
+  "matches": [
+    {
+      "id": "3075056",
+      "league": "以乙南",
+      "home": "拜特西蒙",
+      "away": "雷霍沃特夏普尔",
+      "kickoff": "2027-01-01T00:15+08:00",
+      "state": 0,
+      "source_url": "https://zq.titan007.com/analysis/3075056cn.htm",
+      "has_complete_odds": true,
+      "odds_checked_at": "2026-12-31T23:55:12+08:00",
+      "asian_open": [
+        0.75,
+        0.25,
+        0.95
+      ],
+      "asian_live": [
+        0.7,
+        0.25,
+        1.0
+      ],
+      "euro_live": [
+        1.93,
+        3.35,
+        3.0
+      ],
+      "ou_open": [
+        0.95,
+        2.75,
+        0.75
+      ],
+      "ou_live": [
+        0.95,
+        2.75,
+        0.75
+      ]
+    },
+    {
+      "id": "3047079",
+      "league": "沙特联",
+      "home": "吉达联合",
+      "away": "布赖代合作",
+      "kickoff": "2027-01-01T01:00+08:00",
+      "state": 0,
+      "source_url": "https://zq.titan007.com/analysis/3047079cn.htm",
+      "has_complete_odds": true,
+      "odds_checked_at": "2026-12-31T23:55:12+08:00",
+      "asian_open": [
+        0.99,
+        1.0,
+        0.77
+      ],
+      "asian_live": [
+        1.02,
+        1.25,
+        0.86
+      ],
+      "euro_live": [
+        1.44,
+        4.5,
+        5.4
+      ],
+      "ou_open": [
+        0.93,
+        3.0,
+        0.83
+      ],
+      "ou_live": [
+        0.82,
+        3.0,
+        1.04
+      ]
+    },
+    {
+      "id": "3134093",
+      "league": "以丙",
+      "home": "MS哈波尔洛德",
+      "away": "彼达迪华",
+      "kickoff": "2027-01-01T01:00+08:00",
+      "state": 0,
+      "source_url": "https://zq.titan007.com/analysis/3134093cn.htm",
+      "has_complete_odds": true,
+      "odds_checked_at": "2026-12-31T23:55:12+08:00",
+      "asian_open": [
+        0.97,
+        -1.0,
+        0.73
+      ],
+      "asian_live": [
+        0.95,
+        -1.25,
+        0.75
+      ],
+      "euro_live": [
+        5.9,
+        4.55,
+        1.31
+      ],
+      "ou_open": [
+        0.78,
+        3.0,
+        0.92
+      ],
+      "ou_live": [
+        0.8,
+        3.0,
+        0.9
+      ]
+    },
+    {
+      "id": "3134109",
+      "league": "以丙",
+      "home": "希罗米",
+      "away": "耶胡德",
+      "kickoff": "2027-01-01T02:15+08:00",
+      "state": 0,
+      "source_url": "https://zq.titan007.com/analysis/3134109cn.htm",
+      "has_complete_odds": true,
+      "odds_checked_at": "2026-12-31T23:55:12+08:00",
+      "asian_open": [
+        0.75,
+        -1.0,
+        0.95
+      ],
+      "asian_live": [
+        0.8,
+        -1.0,
+        0.9
+      ],
+      "euro_live": [
+        4.05,
+        4.1,
+        1.52
+      ],
+      "ou_open": [
+        0.9,
+        3.25,
+        0.8
+      ],
+      "ou_live": [
+        0.82,
+        3.25,
+        0.88
+      ]
+    }
+  ]
+}
