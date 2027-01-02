@@ -1,0 +1,150 @@
+{
+  "source": "Titan007 live public football feed",
+  "verified_at": "2027-01-02T22:58:55+08:00",
+  "matches": [
+    {
+      "id": "3004029",
+      "league": "英超",
+      "home": "伯恩茅斯",
+      "away": "阿斯顿维拉",
+      "kickoff": "2027-01-03T01:30+08:00",
+      "state": 0,
+      "source_url": "https://zq.titan007.com/analysis/3004029cn.htm",
+      "has_complete_odds": true,
+      "odds_checked_at": "2027-01-02T22:58:55+08:00",
+      "asian_open": [
+        0.96,
+        0.25,
+        0.92
+      ],
+      "asian_live": [
+        0.91,
+        0.25,
+        0.98
+      ],
+      "euro_live": [
+        2.17,
+        3.65,
+        3.25
+      ],
+      "ou_open": [
+        1.01,
+        3.0,
+        0.85
+      ],
+      "ou_live": [
+        0.84,
+        2.75,
+        1.05
+      ]
+    },
+    {
+      "id": "3013815",
+      "league": "西甲",
+      "home": "莱万特",
+      "away": "巴伦西亚",
+      "kickoff": "2027-01-02T23:15+08:00",
+      "state": 0,
+      "source_url": "https://zq.titan007.com/analysis/3013815cn.htm",
+      "has_complete_odds": true,
+      "odds_checked_at": "2027-01-02T22:58:55+08:00",
+      "asian_open": [
+        0.93,
+        0.0,
+        0.95
+      ],
+      "asian_live": [
+        0.92,
+        0.0,
+        0.97
+      ],
+      "euro_live": [
+        2.72,
+        3.15,
+        2.78
+      ],
+      "ou_open": [
+        0.98,
+        2.5,
+        0.88
+      ],
+      "ou_live": [
+        1.06,
+        2.25,
+        0.83
+      ]
+    },
+    {
+      "id": "3013820",
+      "league": "西甲",
+      "home": "皇家社会",
+      "away": "奥萨苏纳",
+      "kickoff": "2027-01-03T01:30+08:00",
+      "state": 0,
+      "source_url": "https://zq.titan007.com/analysis/3013820cn.htm",
+      "has_complete_odds": true,
+      "odds_checked_at": "2027-01-02T22:58:55+08:00",
+      "asian_open": [
+        0.96,
+        0.75,
+        0.92
+      ],
+      "asian_live": [
+        0.83,
+        0.75,
+        1.06
+      ],
+      "euro_live": [
+        1.65,
+        4.2,
+        5.0
+      ],
+      "ou_open": [
+        0.84,
+        2.75,
+        1.02
+      ],
+      "ou_live": [
+        1.03,
+        3.0,
+        0.85
+      ]
+    },
+    {
+      "id": "3013814",
+      "league": "西甲",
+      "home": "西班牙人",
+      "away": "巴塞罗那",
+      "kickoff": "2027-01-03T04:00+08:00",
+      "state": 0,
+      "source_url": "https://zq.titan007.com/analysis/3013814cn.htm",
+      "has_complete_odds": true,
+      "odds_checked_at": "2027-01-02T22:58:55+08:00",
+      "asian_open": [
+        0.87,
+        -1.75,
+        1.01
+      ],
+      "asian_live": [
+        1.04,
+        -2.0,
+        0.85
+      ],
+      "euro_live": [
+        12.5,
+        7.6,
+        1.2
+      ],
+      "ou_open": [
+        1.0,
+        3.75,
+        0.86
+      ],
+      "ou_live": [
+        0.83,
+        3.75,
+        1.05
+      ]
+    }
+  ]
+}
